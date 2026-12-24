@@ -25,7 +25,7 @@ Mobile Application:
 One of the driver's relatives can use the mobile application. When the system reaches the Severe 2 state, the relative receives an emergency notification containing the driver's live location.
 
 ## How to Run
-[Setup steps for esp32, python and flutter_app]
+Setup steps for esp32, python and flutter_app
 
 ## Team
-- Danura: [Coding and system development]
+- Danura: Coding and system development
